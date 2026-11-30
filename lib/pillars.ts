@@ -522,6 +522,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cephalee-par-abus-medicamenteux",
         "traitement-preventif-migraine",
         "traitement-migraine-avec-aura",
+        "gepants-migraine",
       ],
     },
     en: {
@@ -548,6 +549,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "medication-overuse-headache",
         "migraine-prevention-medication",
         "migraine-with-aura-treatment",
+        "gepants-for-migraine",
       ],
     },
     es: {
@@ -574,6 +576,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cefalea-por-abuso-de-analgesicos",
         "tratamiento-preventivo-migrana",
         "migrana-con-aura-tratamiento",
+        "gepantes-migrana",
       ],
     },
     "es-419": {
@@ -600,6 +603,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cefalea-por-abuso-de-analgesicos",
         "tratamiento-preventivo-migrana",
         "migrana-con-aura-tratamiento",
+        "gepantes-para-la-migrana",
       ],
     },
     de: {
@@ -626,6 +630,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "kopfschmerz-durch-schmerzmittel",
         "migraeneprophylaxe-medikamente",
         "migraene-mit-aura-behandlung",
+        "gepante-migraene",
       ],
     },
     it: {
@@ -652,6 +657,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cefalea-da-abuso-di-farmaci",
         "profilassi-emicrania-farmaci-preventivi",
         "emicrania-con-aura-terapia-cosa-fare",
+        "gepanti-emicrania",
       ],
     },
     pt: {
@@ -678,6 +684,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cefaleia-por-abuso-de-analgesicos",
         "tratamento-preventivo-enxaqueca",
         "enxaqueca-com-aura-tratamento",
+        "gepantes-enxaqueca",
       ],
     },
     "pt-BR": {
@@ -704,6 +711,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cefaleia-por-abuso-de-analgesicos",
         "tratamento-preventivo-enxaqueca",
         "enxaqueca-com-aura-tratamento",
+        "gepantes-para-enxaqueca",
       ],
     },
   },
