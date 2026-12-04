@@ -1058,6 +1058,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-en-chiffres",
         "causes-de-la-migraine",
         "idees-recues-migraine",
+        "pourquoi-les-femmes-ont-plus-de-migraines",
       ],
     },
     en: {
@@ -1075,6 +1076,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-by-the-numbers",
         "what-causes-migraines",
         "migraine-myths",
+        "why-do-women-get-more-migraines-than-men",
       ],
     },
     es: {
@@ -1092,6 +1094,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "glosario-de-migrana",
         "causas-de-la-migrana",
         "mitos-sobre-la-migrana",
+        "migrana-en-mujeres-por-que-mas-frecuente",
       ],
     },
     "es-419": {
@@ -1109,6 +1112,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "estadisticas-de-migrana",
         "causas-de-la-migrana",
         "mitos-sobre-la-migrana",
+        "migrana-en-mujeres-por-que-mas-que-hombres",
       ],
     },
     de: {
@@ -1126,6 +1130,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraene-glossar",
         "migraene-ursachen-gehirn",
         "migraene-mythen",
+        "migraene-bei-frauen-haeufiger-als-maenner",
       ],
     },
     it: {
@@ -1143,6 +1148,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "emicrania-statistiche-mondo-italia",
         "cause-emicrania-cosa-succede-nel-cervello",
         "falsi-miti-emicrania",
+        "emicrania-nelle-donne-perche-piu-frequente",
       ],
     },
     pt: {
@@ -1160,6 +1166,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-em-numeros",
         "causas-da-enxaqueca",
         "mitos-sobre-enxaqueca",
+        "porque-e-que-as-mulheres-tem-mais-enxaqueca",
       ],
     },
     "pt-BR": {
@@ -1177,6 +1184,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-em-numeros",
         "causas-da-enxaqueca",
         "mitos-e-verdades-sobre-enxaqueca",
+        "por-que-mulheres-tem-mais-enxaqueca",
       ],
     },
   },
