@@ -52,6 +52,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-pression-atmospherique-hpa",
         "migraine-et-grossesse",
         "cafe-et-migraine",
+        "migraine-ovulation",
       ],
     },
     en: {
@@ -78,6 +79,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-pressure-drop-hpa-flying-altitude",
         "migraine-during-pregnancy",
         "caffeine-and-migraine",
+        "migraine-ovulation",
       ],
     },
     es: {
@@ -104,6 +106,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migrana-por-baja-presion-hpa-avion-montana",
         "migrana-y-embarazo",
         "cafeina-y-migrana",
+        "migrana-ovulacion",
       ],
     },
     "es-419": {
@@ -130,6 +133,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migrana-por-baja-presion-hpa-avion-montana",
         "migrana-y-embarazo",
         "cafeina-y-migrana",
+        "migrana-en-la-ovulacion",
       ],
     },
     de: {
@@ -156,6 +160,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraene-luftdruckabfall-hpa-flugzeug-berge",
         "migraene-schwangerschaft",
         "koffein-migraene-kaffee",
+        "migraene-eisprung",
       ],
     },
     it: {
@@ -182,6 +187,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "emicrania-calo-di-pressione-hpa-aereo-montagna",
         "emicrania-in-gravidanza",
         "caffe-e-emicrania",
+        "emicrania-ovulazione",
       ],
     },
     pt: {
@@ -208,6 +214,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-queda-de-pressao-hpa-aviao-montanha",
         "enxaqueca-na-gravidez",
         "cafeina-e-enxaqueca",
+        "enxaqueca-ovulacao",
       ],
     },
     "pt-BR": {
@@ -234,6 +241,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-queda-de-pressao-hpa-aviao-montanha",
         "enxaqueca-na-gravidez",
         "cafe-e-enxaqueca",
+        "enxaqueca-ovulacao",
       ],
     },
   },
