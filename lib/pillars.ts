@@ -53,6 +53,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-et-grossesse",
         "cafe-et-migraine",
         "migraine-ovulation",
+        "migraine-chaleur-canicule-soleil",
       ],
     },
     en: {
@@ -80,6 +81,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-during-pregnancy",
         "caffeine-and-migraine",
         "migraine-ovulation",
+        "heat-and-migraines",
       ],
     },
     es: {
@@ -107,6 +109,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migrana-y-embarazo",
         "cafeina-y-migrana",
         "migrana-ovulacion",
+        "migrana-por-calor",
       ],
     },
     "es-419": {
@@ -134,6 +137,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migrana-y-embarazo",
         "cafeina-y-migrana",
         "migrana-en-la-ovulacion",
+        "migrana-por-calor",
       ],
     },
     de: {
@@ -161,6 +165,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraene-schwangerschaft",
         "koffein-migraene-kaffee",
         "migraene-eisprung",
+        "migraene-hitze-sonne-schwuele",
       ],
     },
     it: {
@@ -188,6 +193,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "emicrania-in-gravidanza",
         "caffe-e-emicrania",
         "emicrania-ovulazione",
+        "emicrania-caldo-afa-sole-umidita",
       ],
     },
     pt: {
@@ -215,6 +221,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-na-gravidez",
         "cafeina-e-enxaqueca",
         "enxaqueca-ovulacao",
+        "enxaqueca-e-calor",
       ],
     },
     "pt-BR": {
@@ -242,6 +249,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-na-gravidez",
         "cafe-e-enxaqueca",
         "enxaqueca-ovulacao",
+        "enxaqueca-e-calor",
       ],
     },
   },
