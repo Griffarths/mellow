@@ -54,6 +54,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cafe-et-migraine",
         "migraine-ovulation",
         "migraine-chaleur-canicule-soleil",
+        "migraine-sans-declencheur",
       ],
     },
     en: {
@@ -82,6 +83,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "caffeine-and-migraine",
         "migraine-ovulation",
         "heat-and-migraines",
+        "cant-identify-migraine-triggers",
       ],
     },
     es: {
@@ -110,6 +112,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cafeina-y-migrana",
         "migrana-ovulacion",
         "migrana-por-calor",
+        "migrana-sin-desencadenante",
       ],
     },
     "es-419": {
@@ -138,6 +141,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cafeina-y-migrana",
         "migrana-en-la-ovulacion",
         "migrana-por-calor",
+        "migrana-sin-desencadenante",
       ],
     },
     de: {
@@ -166,6 +170,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "koffein-migraene-kaffee",
         "migraene-eisprung",
         "migraene-hitze-sonne-schwuele",
+        "migraene-ohne-ausloeser",
       ],
     },
     it: {
@@ -194,6 +199,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "caffe-e-emicrania",
         "emicrania-ovulazione",
         "emicrania-caldo-afa-sole-umidita",
+        "emicrania-senza-fattori-scatenanti",
       ],
     },
     pt: {
@@ -222,6 +228,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cafeina-e-enxaqueca",
         "enxaqueca-ovulacao",
         "enxaqueca-e-calor",
+        "enxaqueca-sem-desencadeante",
       ],
     },
     "pt-BR": {
@@ -250,6 +257,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "cafe-e-enxaqueca",
         "enxaqueca-ovulacao",
         "enxaqueca-e-calor",
+        "enxaqueca-sem-gatilho",
       ],
     },
   },
