@@ -547,6 +547,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "traitement-preventif-migraine",
         "traitement-migraine-avec-aura",
         "gepants-migraine",
+        "migraine-au-travail",
       ],
     },
     en: {
@@ -574,6 +575,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-prevention-medication",
         "migraine-with-aura-treatment",
         "gepants-for-migraine",
+        "migraine-at-work",
       ],
     },
     es: {
@@ -601,6 +603,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "tratamiento-preventivo-migrana",
         "migrana-con-aura-tratamiento",
         "gepantes-migrana",
+        "migrana-en-el-trabajo",
       ],
     },
     "es-419": {
@@ -628,6 +631,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "tratamiento-preventivo-migrana",
         "migrana-con-aura-tratamiento",
         "gepantes-para-la-migrana",
+        "migrana-en-el-trabajo",
       ],
     },
     de: {
@@ -655,6 +659,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraeneprophylaxe-medikamente",
         "migraene-mit-aura-behandlung",
         "gepante-migraene",
+        "migraene-arbeit-attacke-buero-studium",
       ],
     },
     it: {
@@ -682,6 +687,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "profilassi-emicrania-farmaci-preventivi",
         "emicrania-con-aura-terapia-cosa-fare",
         "gepanti-emicrania",
+        "emicrania-al-lavoro",
       ],
     },
     pt: {
@@ -709,6 +715,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "tratamento-preventivo-enxaqueca",
         "enxaqueca-com-aura-tratamento",
         "gepantes-enxaqueca",
+        "enxaqueca-no-trabalho",
       ],
     },
     "pt-BR": {
@@ -736,6 +743,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "tratamento-preventivo-enxaqueca",
         "enxaqueca-com-aura-tratamento",
         "gepantes-para-enxaqueca",
+        "enxaqueca-no-trabalho",
       ],
     },
   },
