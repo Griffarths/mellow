@@ -937,6 +937,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "meilleure-application-migraine",
         "rapport-migraine-pour-le-medecin",
         "noter-sa-migraine-pendant-la-crise",
+        "migraine-et-anxiete",
       ],
     },
     en: {
@@ -956,6 +957,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "best-migraine-app",
         "migraine-report-for-doctor",
         "how-to-track-migraines-when-in-pain",
+        "migraine-and-anxiety",
       ],
     },
     es: {
@@ -975,6 +977,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "mejor-app-para-migrana-criterios",
         "informe-de-migrana-para-el-medico",
         "anotar-la-migrana-durante-la-crisis",
+        "migrana-y-ansiedad",
       ],
     },
     "es-419": {
@@ -994,6 +997,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "mejor-app-para-migrana",
         "informe-de-migrana-para-el-medico",
         "como-anotar-una-migrana-cuando-tienes-dolor",
+        "migrana-y-ansiedad",
       ],
     },
     de: {
@@ -1013,6 +1017,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraene-app-10-kriterien",
         "migraene-bericht-fuer-den-arzt",
         "migraene-notieren-minimales-tagebuch",
+        "migraene-und-angst",
       ],
     },
     it: {
@@ -1032,6 +1037,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migliore-app-per-emicrania",
         "report-emicrania-per-il-medico",
         "annotare-emicrania-durante-attacco",
+        "emicrania-e-ansia",
       ],
     },
     pt: {
@@ -1051,6 +1057,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "melhor-aplicacao-para-enxaqueca",
         "relatorio-de-enxaqueca-para-o-medico",
         "anotar-enxaqueca-durante-a-crise",
+        "enxaqueca-e-ansiedade",
       ],
     },
     "pt-BR": {
@@ -1070,6 +1077,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "melhor-aplicativo-para-enxaqueca",
         "relatorio-de-enxaqueca-para-o-medico",
         "como-anotar-enxaqueca-na-crise",
+        "enxaqueca-e-ansiedade",
       ],
     },
   },
