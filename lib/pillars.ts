@@ -768,6 +768,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraine-dangereuse-risques-etudes",
         "migraine-irm-faut-il-passer-imagerie",
         "cephalee-de-tension-symptomes-duree-migraine",
+        "migraines-qui-s-aggravent",
       ],
     },
     en: {
@@ -789,6 +790,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "is-migraine-dangerous",
         "mri-for-migraine",
         "tension-headache-symptoms",
+        "migraines-getting-worse",
       ],
     },
     es: {
@@ -810,6 +812,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "es-peligrosa-la-migrana",
         "resonancia-magnetica-migrana",
         "cefalea-tensional-sintomas-duracion-migrana",
+        "migranas-que-empeoran",
       ],
     },
     "es-419": {
@@ -831,6 +834,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "es-peligrosa-la-migrana",
         "resonancia-magnetica-migrana",
         "cefalea-tensional-sintomas-duracion-diferencias-migrana",
+        "migranas-que-empeoran",
       ],
     },
     de: {
@@ -852,6 +856,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "migraene-gefaehrlich-risiken-studien",
         "mrt-bei-migraene",
         "spannungskopfschmerzen-symptome-dauer-migraene",
+        "migraene-wird-schlimmer",
       ],
     },
     it: {
@@ -873,6 +878,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "emicrania-pericolosa-rischi-studi",
         "risonanza-magnetica-emicrania",
         "cefalea-tensiva-sintomi-durata-differenze-emicrania",
+        "emicrania-che-peggiora",
       ],
     },
     pt: {
@@ -894,6 +900,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-e-perigosa",
         "ressonancia-magnetica-enxaqueca",
         "dor-de-cabeca-de-tensao-sintomas-duracao",
+        "enxaqueca-a-piorar",
       ],
     },
     "pt-BR": {
@@ -915,6 +922,7 @@ export const PILLARS: Record<PillarId, Pillar> = {
         "enxaqueca-e-perigosa",
         "ressonancia-magnetica-enxaqueca",
         "dor-de-cabeca-tensional-sintomas-duracao",
+        "enxaqueca-piorando",
       ],
     },
   },
