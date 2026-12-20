@@ -14,3 +14,6 @@ export default function robots(): MetadataRoute.Robots {
     host: SITE_URL,
   };
 }
+
+// Static export: the file is written at build time.
+export const dynamic = "force-static";

@@ -150,3 +150,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return entries;
 }
+
+// Static export: the file is written at build time.
+export const dynamic = "force-static";

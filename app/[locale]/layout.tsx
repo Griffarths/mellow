@@ -5,6 +5,7 @@ import { QrWidget } from "@/components/QrWidget";
 import { ScrollReset } from "@/components/ScrollReset";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { RememberLocale } from "@/components/RememberLocale";
 import { SiteAnalytics } from "@/components/SiteAnalytics";
 import { routing } from "@/i18n/routing";
 import { APP_STORE_ID } from "@/lib/stores";
@@ -73,6 +74,7 @@ export default async function LocaleLayout({
           before React loads: not a real mismatch. */}
       <body className="bg-white font-sans text-ink antialiased" suppressHydrationWarning>
         <NextIntlClientProvider>
+          <RememberLocale />
           <ScrollReset />
           {children}
           <QrWidget />
