@@ -130,18 +130,18 @@ export default function LegalContentEn() {
         application, is hosted by:
       </p>
       <p>
-        <strong>Vercel Inc.</strong>
+        <strong>Cloudflare, Inc.</strong>
         <br />
-        440 N Barranca Avenue #4133
+        101 Townsend St.
         <br />
-        Covina, CA 91723, United States
+        San Francisco, CA 94107, United States
         <br />
         <a
-          href="https://vercel.com"
+          href="https://www.cloudflare.com"
           target="_blank"
           rel="noopener noreferrer"
         >
-          https://vercel.com
+          https://www.cloudflare.com
         </a>
       </p>
 

@@ -1,4 +1,4 @@
-// Run after `next build` (the "build" script, on Vercel too): every entry of
+// Run after `next build` (the "build" script, on Cloudflare too): every entry of
 // an article's table of contents (components/blog/TocBar.tsx) must lead to a
 // heading of that article. Otherwise the build fails and the site stays on
 // its previous version, instead of publishing a table of contents whose links

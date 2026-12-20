@@ -133,18 +133,18 @@ export default function LegalContentFr() {
         l&apos;application Mellow, est hébergé par&nbsp;:
       </p>
       <p>
-        <strong>Vercel Inc.</strong>
+        <strong>Cloudflare, Inc.</strong>
         <br />
-        440 N Barranca Avenue #4133
+        101 Townsend St.
         <br />
-        Covina, CA 91723, États-Unis
+        San Francisco, CA 94107, États-Unis
         <br />
         <a
-          href="https://vercel.com"
+          href="https://www.cloudflare.com"
           target="_blank"
           rel="noopener noreferrer"
         >
-          https://vercel.com
+          https://www.cloudflare.com
         </a>
       </p>
 
