@@ -5,7 +5,6 @@ import { LOCALES, routing } from "../i18n/routing";
 import { APP_STORE_INSTAGRAM_URL, APP_STORE_URL, PLAY_STORE_INSTAGRAM_URL, PLAY_STORE_URL } from "../lib/stores";
 
 type Env = { ASSETS: { fetch(request: Request | URL | string): Promise<Response> } };
-const MEDIA = "https://qisndhsdaq4bsmud.public.blob.vercel-storage.com/carousel-studio/";
 const ANDROID_PAGE = /^\/(?:(?:en|fr|de|it|es|es-419|pt|pt-BR)\/)?android\/?$/;
 const STORE_LINKS: Record<string, { play: string; appStore: string }> = {
   "/qr": { play: PLAY_STORE_URL, appStore: APP_STORE_URL },
@@ -50,8 +49,6 @@ export default {
       const to = /android/i.test(agent) ? links.play : /iphone|ipad|ipod|macintosh/i.test(agent) ? links.appStore : new URL("/", url).toString();
       return go(to, 307, "no-store");
     }
-    // Carousel Studio's media for TikTok: served from this domain, stored elsewhere.
-    if (path.startsWith("/cs-media/")) return fetch(MEDIA + path.slice("/cs-media/".length) + url.search, { method: request.method, headers: request.headers.get("range") ? { range: request.headers.get("range")! } : {} });
     // English has no prefix.
     if (path === "/en" || path.startsWith("/en/")) return go((path.slice(3) || "/") + url.search, 307);
     if (path === "/") {
