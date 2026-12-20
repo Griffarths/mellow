@@ -15,5 +15,7 @@ fs.rmSync(path.join(OUT, "_not-found"), { recursive: true, force: true });
 for (const f of ["_not-found.html", "_not-found.txt"]) fs.rmSync(path.join(OUT, f), { force: true });
 const pairs = [...fs.readFileSync("next.config.ts", "utf8").matchAll(/^\s+\["(\/[^"]+)", "(\/[^"]+)"\],/gm)];
 fs.writeFileSync(path.join(OUT, "_redirects"), pairs.filter((m) => !m[1].startsWith("/en/")).map((m) => `${m[1]} ${m[2]} 301`).join("\n") + "\n");
+// The trial address (….workers.dev) is a copy of the site: kept out of search engines.
+fs.writeFileSync(path.join(OUT, "_headers"), "https://:name.:account.workers.dev/*\n  X-Robots-Tag: noindex\n");
 const files = fs.readdirSync(OUT, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length;
 console.log(`static-site: ${files} files, ${pairs.length} redirects`);
