@@ -5,7 +5,7 @@ export default function LegalContentIt() {
     <>
       <h1>Note legali · Mellow</h1>
       <p>
-        <strong>Ultimo aggiornamento: 16 novembre 2026</strong>
+        <strong>Ultimo aggiornamento: 20 dicembre 2026</strong>
       </p>
 
       <h2>1. Editore dell&apos;applicazione</h2>

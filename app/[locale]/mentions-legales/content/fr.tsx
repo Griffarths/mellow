@@ -5,7 +5,7 @@ export default function LegalContentFr() {
     <>
       <h1>Mentions légales · Mellow</h1>
       <p>
-        <strong>Dernière mise à jour&nbsp;: 16 novembre 2026</strong>
+        <strong>Dernière mise à jour&nbsp;: 20 décembre 2026</strong>
       </p>
 
       <h2>1. Éditeur de l&apos;application</h2>

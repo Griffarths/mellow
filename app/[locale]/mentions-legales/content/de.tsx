@@ -5,7 +5,7 @@ export default function LegalContentDe() {
     <>
       <h1>Impressum · Mellow</h1>
       <p>
-        <strong>Letzte Aktualisierung: 16. November 2026</strong>
+        <strong>Letzte Aktualisierung: 20. Dezember 2026</strong>
       </p>
 
       <h2>1. Anbieter der Anwendung</h2>

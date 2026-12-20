@@ -5,7 +5,7 @@ export default function LegalContentEn() {
     <>
       <h1>Legal Notice · Mellow</h1>
       <p>
-        <strong>Last updated: November 16, 2026</strong>
+        <strong>Last updated: December 20, 2026</strong>
       </p>
 
       <h2>1. Publisher</h2>

@@ -5,7 +5,7 @@ export default function LegalContentPtBr() {
     <>
       <h1>Aviso legal · Mellow</h1>
       <p>
-        <strong>Última atualização: 16 de novembro de 2026</strong>
+        <strong>Última atualização: 20 de dezembro de 2026</strong>
       </p>
 
       <h2>1. Editor do aplicativo</h2>

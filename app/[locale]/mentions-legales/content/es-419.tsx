@@ -5,7 +5,7 @@ export default function LegalContentEs419() {
     <>
       <h1>Aviso legal · Mellow</h1>
       <p>
-        <strong>Última actualización: 16 de noviembre de 2026</strong>
+        <strong>Última actualización: 20 de diciembre de 2026</strong>
       </p>
 
       <h2>1. Editor de la aplicación</h2>
