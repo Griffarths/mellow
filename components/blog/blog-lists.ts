@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { fullPath } from "@/i18n/paths";
 import { type BlogLocale, type CardArticle, getAllArticles, getPillarArticles, toCard } from "@/lib/blog";
 import { PILLARS, PILLAR_IDS, pillarOfArticle, type PillarId } from "@/lib/pillars";
 import type { BlogTab } from "./BlogBrowser";
@@ -9,11 +10,11 @@ import type { BlogTab } from "./BlogBrowser";
 export async function blogTabs(locale: BlogLocale, current: PillarId | null): Promise<BlogTab[]> {
   const t = await getTranslations({ locale, namespace: "blog" });
   return [
-    { href: "/blog", label: t("allArticles"), count: getAllArticles(locale).length, active: current === null },
+    { href: fullPath(locale, "/blog"), label: t("allArticles"), count: getAllArticles(locale).length, active: current === null },
     ...PILLAR_IDS.map((id) => ({ id, count: getPillarArticles(locale, id).length }))
       .filter((c) => c.count > 0)
       .map(({ id, count }) => ({
-        href: `/blog/${PILLARS[id][locale].slug}`,
+        href: fullPath(locale, `/blog/${PILLARS[id][locale].slug}`),
         label: PILLARS[id][locale].label,
         count,
         active: id === current,

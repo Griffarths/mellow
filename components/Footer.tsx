@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { fullPath } from "@/i18n/paths";
 import type { Locale } from "@/i18n/routing";
 import { ABOUT_PATH } from "@/lib/about";
 import { DOCTOR_PATH } from "@/lib/doctor";
@@ -27,6 +28,8 @@ export function Footer({ localePaths }: Props = {}) {
   const locale = useLocale();
   const about = ABOUT_PATH[locale] ?? ABOUT_PATH.en;
   const doctor = DOCTOR_PATH[locale] ?? DOCTOR_PATH.en;
+  const paths =
+    localePaths && Object.fromEntries(Object.entries(localePaths).map(([l, path]) => [l, fullPath(l, path)]));
 
   return (
     <footer className="border-t border-surface-line">
@@ -105,7 +108,7 @@ export function Footer({ localePaths }: Props = {}) {
           <span>© {new Date().getFullYear()} Mellow</span>
           {/* Pulled by its own padding so the label lines up with the edge. */}
           <div className="md:-mr-3">
-            <LanguageSwitcher direction="up" paths={localePaths} />
+            <LanguageSwitcher direction="up" paths={paths} />
           </div>
         </div>
       </div>

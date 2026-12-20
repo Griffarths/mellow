@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { fullPath } from "@/i18n/paths";
 import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/stores";
 import { DOCTOR_PATH } from "@/lib/doctor";
 import { typographize } from "@/lib/typography";
@@ -25,7 +26,7 @@ export function Nav({ overHero = false }: { overHero?: boolean } = {}) {
   const locale = useLocale();
   const resources = isToolLocale(locale)
     ? toolsMenu(locale).map((tool) => ({
-        href: tool.path,
+        href: fullPath(locale, tool.path),
         label: tool.navLabel,
         // French: a non-breaking space before "?".
         description: typographize(tool.menuDescription, locale),
@@ -81,12 +82,12 @@ export function Nav({ overHero = false }: { overHero?: boolean } = {}) {
         </div>
         <MobileMenu
           top={[
-            { href: "/app", label: t("app") },
-            { href: doctor, label: t("doctor") },
+            { href: fullPath(locale, "/app"), label: t("app") },
+            { href: fullPath(locale, doctor), label: t("doctor") },
           ]}
           resourcesTitle={isToolLocale(locale) ? TOOLS_LABEL[locale] : ""}
           resources={resources}
-          links={[{ href: "/blog", label: t("blog") }]}
+          links={[{ href: fullPath(locale, "/blog"), label: t("blog") }]}
           download={{
             label: t("download"),
             appStoreUrl: APP_STORE_URL,

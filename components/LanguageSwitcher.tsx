@@ -3,11 +3,12 @@
 import { useEffect, useRef, useState, useTransition } from "react";
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
+import { barePath } from "@/i18n/paths";
 import { LOCALES, LOCALE_LABELS, type Locale } from "@/i18n/routing";
 
 type Props = {
   direction?: "down" | "up";
-  // This page's path in each language, for pages whose URL changes with the
+  // This page's full path (see i18n/paths.ts) in each language, for pages whose URL changes with the
   // language (tools, articles, About). A language missing from the map has
   // no version of the page. Without a map, the path stays the same.
   paths?: Partial<Record<Locale, string>>;
@@ -49,7 +50,8 @@ export function LanguageSwitcher({ direction = "down", paths }: Props = {}) {
     setOpen(false);
     if (next === locale) return;
     startTransition(() => {
-      const target = paths ? (paths[next] ?? fallbackPath(pathname)) : pathname;
+      const path = paths?.[next];
+      const target = !paths ? pathname : path ? barePath(path) : fallbackPath(pathname);
       router.replace(target, { locale: next });
     });
   }

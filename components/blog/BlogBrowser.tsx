@@ -3,6 +3,7 @@
 import { useMemo, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { barePath } from "@/i18n/paths";
 import type { CardArticle } from "@/lib/blog-card";
 import { ArticleCard } from "./ArticleCard";
 
@@ -69,7 +70,7 @@ export function BlogBrowser({ tabs, cards, index, count, children }: Props) {
             {tabs.map((tab) => (
               <Link
                 key={tab.href}
-                href={tab.href}
+                href={barePath(tab.href)}
                 aria-current={tab.active ? "page" : undefined}
                 className={`shrink-0 whitespace-nowrap rounded-chip px-4 py-2 text-sm font-semibold transition ${
                   tab.active ? "bg-ink text-white" : "bg-surface-soft text-ink hover:bg-surface-line"
@@ -84,7 +85,7 @@ export function BlogBrowser({ tabs, cards, index, count, children }: Props) {
             {tabs.map((tab) => (
               <li key={tab.href}>
                 <Link
-                  href={tab.href}
+                  href={barePath(tab.href)}
                   aria-current={tab.active ? "page" : undefined}
                   className={`flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-[15px] transition ${
                     tab.active ? "bg-surface-soft font-bold text-ink" : "font-medium text-ink-2 hover:bg-surface-soft hover:text-ink"

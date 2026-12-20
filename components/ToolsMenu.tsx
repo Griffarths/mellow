@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Link } from "@/i18n/navigation";
+import { barePath } from "@/i18n/paths";
 
 type Props = {
   label: string;
@@ -56,7 +57,7 @@ export function ToolsMenu({ label, items, className = "" }: Props) {
           {items.map((item) => (
             <Link
               key={item.href}
-              href={item.href}
+              href={barePath(item.href)}
               onClick={() => setOpen(false)}
               className="block rounded-btn px-3 py-2.5 transition hover:bg-surface-soft"
             >

@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
+import { barePath } from "@/i18n/paths";
 import { DownloadButton } from "./DownloadButton";
 
 type Item = { href: string; label: string; description?: string };
@@ -83,7 +84,7 @@ export function MobileMenu({
           <ul className="divide-y divide-surface-line border-b border-surface-line">
             {top.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} onClick={close} className="block py-3.5 text-base font-semibold text-ink">
+                <Link href={barePath(item.href)} onClick={close} className="block py-3.5 text-base font-semibold text-ink">
                   {item.label}
                 </Link>
               </li>
@@ -94,7 +95,7 @@ export function MobileMenu({
           <ul className="mt-2 divide-y divide-surface-line">
             {resources.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} onClick={close} className="block py-3.5">
+                <Link href={barePath(item.href)} onClick={close} className="block py-3.5">
                   <span className="block text-base font-semibold text-ink">{item.label}</span>
                   {item.description && (
                     <span className="mt-0.5 block text-sm leading-snug text-ink-3">{item.description}</span>
@@ -107,7 +108,7 @@ export function MobileMenu({
           <ul className="mt-4 divide-y divide-surface-line border-t border-surface-line">
             {links.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} onClick={close} className="block py-3.5 text-base font-semibold text-ink">
+                <Link href={barePath(item.href)} onClick={close} className="block py-3.5 text-base font-semibold text-ink">
                   {item.label}
                 </Link>
               </li>
